@@ -1,0 +1,70 @@
+:root {
+  --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  font-family: var(--sans);
+  color: #17151f;
+  background: #f7f8fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --page-bg: #f7f8fb;
+  --header-bg: rgba(255,255,255,.94);
+  --surface: #fff;
+  --result-bg: #fbfbfd;
+  --text: #191722;
+  --muted: #858190;
+  --muted-strong: #494452;
+  --border: #ebeaf0;
+  --purple: #6354b8;
+  --purple-soft: #ded9f2;
+  --purple-faint: #faf9ff;
+  --range-bg: #e8e6ef;
+  --check-border: #d2cfd8;
+  --shadow: rgba(31,27,49,.08);
+  --shadow-light: rgba(36,31,55,.04);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  color: #f2eff8;
+  background: #17151f;
+  --page-bg: #17151f;
+  --header-bg: rgba(27,24,36,.96);
+  --surface: #211e2b;
+  --result-bg: #292536;
+  --text: #f4f1fa;
+  --muted: #aaa4b8;
+  --muted-strong: #ddd8e6;
+  --border: #39354a;
+  --purple: #a99ce8;
+  --purple-soft: #59506e;
+  --purple-faint: #2c283b;
+  --range-bg: #454055;
+  --check-border: #625d72;
+  --shadow: rgba(0,0,0,.24);
+  --shadow-light: rgba(0,0,0,.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(99, 84, 184, 0.25);
+  outline-offset: 2px;
+}
